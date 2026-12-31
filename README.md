@@ -22,20 +22,21 @@ I enjoy building scalable data platforms, optimizing distributed processing work
 
 ⸻
 
-🛠️ Technical Expertise
+## 🛠️ Technical Expertise
 
-Category	Technologies
-Programming	Python, PySpark, SQL, Spark SQL, T-SQL, PL/SQL, Bash
-Cloud Platforms	Microsoft Azure, AWS
-Data Platforms	Azure Databricks, Snowflake, Delta Lake
-Data Architecture	Medallion Architecture, Lakehouse, Data Warehousing, Star Schema, SCD Type 1/2
-Streaming	Apache Kafka, AWS Kinesis, Google Pub/Sub
-Databases	SQL Server, PostgreSQL, Oracle, Azure SQL, Redshift
-Orchestration	Azure Data Factory, Apache Airflow, Prefect, AWS Glue, dbt
-DevOps	Git, GitHub Actions, Terraform, Docker, Kubernetes
-Integration	REST APIs, JSON, API Integration
-Monitoring	Datadog, Azure Monitor, Amazon CloudWatch
-Testing	Unit Testing, Integration Testing, Data Pipeline Testing, Reconciliation
+| Category | Technologies & Tools |
+| --- | --- |
+| **Programming Languages** | Python, PySpark, SQL, Spark SQL, T-SQL, PL/SQL, Bash |
+| **Cloud Platforms** | Microsoft Azure, AWS |
+| **Data Platforms** | Azure Databricks, Snowflake, Delta Lake |
+| **Data Architecture** | Medallion Architecture, Lakehouse, Data Warehousing, Star Schema, SCD Type 1/2 |
+| **Streaming** | Apache Kafka, AWS Kinesis, Google Pub/Sub |
+| **Databases** | SQL Server, PostgreSQL, Oracle, Azure SQL, Amazon Redshift |
+| **Orchestration & Workflow** | Azure Data Factory, Apache Airflow, Prefect, AWS Glue, dbt |
+| **DevOps & Infrastructure** | Git, GitHub Actions, Terraform, Docker, Kubernetes |
+| **Data Integration** | REST APIs, JSON, API Integration |
+| **Monitoring** | Datadog, Azure Monitor, Amazon CloudWatch |
+| **Testing** | Unit Testing, Integration Testing, Data Pipeline Testing, Reconciliation |
 
 ⸻
 
@@ -187,13 +188,13 @@ Visit My Portfolio Website
 
 📬 Connect With Me
 
-I’m interested in connecting with data engineering professionals, technology leaders and organizations working on modern cloud data platforms.
+I’m interested in connecting with data engineering professionals, technology leaders, and organizations working on modern cloud data platforms.
 
-Platform	Link
-GitHub	tajamulhussain-de
-LinkedIn	Tajamul Hussain
-Email	Tajamulhussain8work@gmail.com
-Location	Toronto, Ontario, Canada
+
+* 💻 GitHub	tajamulhussain-de
+* 🔗 LinkedIn	Tajamul Hussain
+* 📧 Email	Tajamulhussain8work@gmail.com
+* 📍 Location	Toronto, Ontario, Canada
 
 ⸻
 
